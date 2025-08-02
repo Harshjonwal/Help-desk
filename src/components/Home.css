@@ -1,0 +1,41 @@
+/* Base styles for the container */
+.top-bar {
+  background-color: #1e3a8a; /* deep blue */
+  color: #ffffff;
+  padding: 1rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Paragraph text under the bar */
+p {
+  background-color: #f1f5f9; /* light gray */
+  padding: 0.75rem;
+  text-align: center;
+  font-weight: 500;
+  color: #334155; /* slate gray text */
+  margin: 0;
+}
+
+/* Emergency Button */
+button {
+  display: block;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background-color: #2563eb; /* blue button */
+  color: #ffffff;
+  border: none;
+  border-radius: 0.75rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  cursor: pointer;
+  width: 80%;
+  max-width: 800px;
+  transition: background-color 0.3s ease;
+}
+
+/* Button hover effect */
+button:hover {
+  background-color: #1d4ed8;
+}

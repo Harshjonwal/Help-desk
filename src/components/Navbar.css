@@ -1,0 +1,28 @@
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.nav-item {
+  background-color: #e5e7eb; /* light gray */
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  text-decoration: none;
+  color: #111827; /* dark gray text */
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+/* Active link styling */
+.nav-item.active {
+  background-color: #ef4444; /* red */
+  color: white;
+}
+
+/* Hover effect */
+.nav-item:hover {
+  background-color: #d1d5db; /* darker gray */
+}
